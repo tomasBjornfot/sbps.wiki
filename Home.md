@@ -1,4 +1,3 @@
-# Home
 **An afforable milling machine for shaping surfboards.**
 
 Welcome to the sbps wiki!
