@@ -1,1 +1,1 @@
-** Installation instructions **
+**Installation instructions**
