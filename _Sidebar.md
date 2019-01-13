@@ -1,5 +1,7 @@
-**Getting Started Pages**
 1. [ ] [Home](https://github.com/tomasBjornfot/sbps/wiki)
+
+**Getting Started Pages**
+
 1. [ ] [Installation](https://github.com/tomasBjornfot/sbps/wiki/Installation)
 1. [ ] Operation
 1. [ ] [Maintenance](https://github.com/tomasBjornfot/sbps/wiki/Maintenance)
