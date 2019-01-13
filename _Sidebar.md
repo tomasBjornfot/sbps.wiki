@@ -8,4 +8,4 @@
 **The documentation pages**
 
 1. [ ] [Tinyg Configuration](https://github.com/tomasBjornfot/sbps/wiki/Tinyg-configuration)
-1. [ ] asdas
+1. [ ] [Milling settings](https://github.com/tomasBjornfot/sbps/wiki/Milling-settings)
